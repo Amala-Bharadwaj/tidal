@@ -38,8 +38,8 @@ export default {
       },
     },
     {
-      seconds: 25,
-      say: "Here's how it does on 13 patients it never saw. Guessing the typical rate is off by 2.7 breaths a minute. Breath in the Pulse is off by 1.4, half the error. That ties the hospital's chest monitor at 1.3, which needs wires on the chest. And it puts patients in the right early warning band 93 percent of the time, more often than the monitor's 87.",
+      seconds: 9,
+      say: "Here's how it does on 13 patients it never saw. Breath in the Pulse is off by 1.4.",
       action: async page => { await page.mouse.move(5, 5); await scrollTo(page, "#split"); },
     },
     {

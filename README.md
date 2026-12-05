@@ -46,7 +46,7 @@ Respiratory rate is the earliest and most sensitive vital sign of deterioration,
 
 Bias +0.29 bpm, 95% limits of agreement -3.7 to +4.3 bpm on answered windows.
 
-**What this means.** When Breath in the Pulse answers, its error is close to the bedside monitor's chest-impedance measurement, using only the oximeter. Abstaining on the 21% of windows with the highest predicted error cuts MAE from 2.14 to 1.36 bpm. The common rule of abstaining when the three modulations disagree did not help here (3.72 bpm while dropping nearly half the windows); a learned error model was better in cross-validation and on the held-out set.
+**What this means.** The answered rows and the always-answer rows cover different windows, so compare like with like. On the same 287 windows where Breath in the Pulse answers, its error is 1.36 bpm, guessing the training median is 1.93 bpm and the bedside chest-impedance monitor is 1.04 bpm; the share in the right NEWS2 band is 92.7%, 93.4% and 92.3%. So when it answers, it is about 30% more accurate than guessing using only the oximeter, and the wired chest monitor remains more accurate. Abstaining on the 21% of windows with the highest predicted error cuts MAE from 2.14 to 1.36 bpm. The common rule of abstaining when the three modulations disagree did not help here (3.72 bpm while dropping nearly half the windows); a learned error model was better in cross-validation and on the held-out set.
 
 ## Where it stops being useful
 
